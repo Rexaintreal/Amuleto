@@ -21,11 +21,11 @@ the extra switches (9, only 2 used) and resistors (40, only 1 used) are minimum 
 
 Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i checked each part against the others before ordering.
 
-![FlyRobo cart](images/Cart1FlyRobo.png)
+![FlyRobo cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart1FlyRobo.png)
 
-![Robu cart](images/Cart2Robu.png)
+![Robu cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart2Robu.png)
 
-![Amazon cart](images/Cart3Amazon.png)
+![Amazon cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart3Amazon.png)
 
 **Total time spent: 0.5h**
 
@@ -40,7 +40,8 @@ first plan was a small OLED or LEDs, then i switched to a color display so my fr
 
 ### Cover Image
 
-![Rough design sketch](images/CoverImage.png)
+![Rough design sketch](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/CoverImage.png)
+
 
 will change this to the 3d model real soon
 
