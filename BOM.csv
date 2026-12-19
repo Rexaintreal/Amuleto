@@ -1,0 +1,11 @@
+Item,Qty,Unit Price (INR),Total (INR),Unit Price (USD),Total (USD),Link,Notes
+ESP32-C3 Super Mini 4MB Flash,1,274,274,2.966,2.97,https://www.flyrobo.in/esp32-c3-super-mini-development-board-with-4mb-flash,Main controller
+1.3 inch 240x240 ST7789 SPI TFT display,1,349,349,3.777,3.78,https://robu.in/product/st7789-driver-spi-interface-display-module/,Display
+TP4056 Type-C charger module with overcurrent protection,1,18,18,0.195,0.19,https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/,Battery charging; programming resistor swapped to 4.7k
+KP 702030 3.7V 500mAh LiPo battery (JST 1.25mm),1,275,275,2.976,2.98,https://www.amazon.in/gp/product/B0H6V2RCPQ,Battery
+Slide switch SS-12D00 1P2T,9,1.61,14.49,0.017,0.16,https://robu.in/product/1-month-warranty-255/,2 used (power + upload mode); 7 extras due to minimum order
+4.7k ohm 1/8W resistor,40,0.25,10,0.003,0.11,https://robu.in/product/4-7k-ohm-1-8w-through-hole-resistor-pack-of-5000/,1 used for charge current (~250mA); 39 extras due to minimum order
+26AWG silicone wire - black,1,20,20,0.216,0.22,https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-black/,Ground and signal wiring
+26AWG silicone wire - red,1,20,20,0.216,0.22,https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-red/,Power wiring
+Shipping (all orders),1,153,153,1.656,1.66,,FlyRobo 59 + Amazon 45 + Robu 49
+TOTAL,,,1133.49,,12.27,,Rate used: 1 USD = 92 INR
