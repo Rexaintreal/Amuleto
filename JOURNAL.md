@@ -3,8 +3,38 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "1h 30m"
+total_time: "2h"
 ---
+
+# December 20, 2026: Orders placed, but out of money for the ESP32
+
+its 20 dec (past 12 am lol) so yeah i ordered some stuff but not the main esp32 c3 super mini controller need funds :cryin
+
+### What got ordered
+
+i had a $10 grant from Forge left over from my past projects, and i used it for this one. it paid for the Robu order (₹480.49: display, TP4056, switches, resistors and wire) and the battery from amazon. the battery is due Friday and the Robu parts are processing.
+
+![Robu invoice](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/RobuInvoice.png)
+
+![Amazon order](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/AmazonOrder.png)
+
+### What didn't
+
+FlyRobo wouldn't take the card because it doesn't accept international payments, so the ESP32-C3 Super Mini (₹333) isn't ordered. i have 0.05 dollars left in my grant card :( and my personal funds are almost over the only way is to either use my older soldered esp32 c3 super mini ig idk will check it out as last resort    
+
+### The plan
+
+the ESP32 is the one part i can't test anything without, so i have two options:
+
+- wait for the Fabricate grant after the design review, then order the board and the case prints
+- if time runs short before Jan 6, ask my parents for the money and order it from FlyRobo with UPI
+
+if i dont have the grant or approval till 25th ill order it myself :pray
+
+in the meantime i'll finish the design phase: KiCad schematic i.e just the wiring diagram, BOM (still needs the 3d printing cost) and the 3D CAD files, then submit the design review.
+
+
+**Total time spent: 0.5h**
 
 # December 19, 2026: Repo, BOM and first push
 <!-- fabricate:entry 6939 -->
@@ -20,7 +50,7 @@ the extra switches (9, only 2 used) and resistors (40, only 1 used) are minimum 
 
 ### Orders
 
-Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i checked each part against the others before ordering.
+Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i checked each part against the others before ordering (which i'll be doing later).
 
 ![FlyRobo cart](https://fabricate.hackclub-assets.com/d05879df40b3ded75745808c789d856e5ae7dceabc70f0f2b972570f70f1e741/image-png/Cart1FlyRobo.png)
 
@@ -28,7 +58,7 @@ Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320.
 
 ![Amazon cart](https://fabricate.hackclub-assets.com/ccfcdfa8ed4670202993115e99b518d53c84a697efcbad98fccf0417e4dd5093/image-png/Cart3Amazon.png)
 
-**Total time spent: 30m**
+**Total time spent: 0.5h**
 
 # December 18, 2026: Idea, picking parts and starting the project
 <!-- fabricate:entry 6940 -->
@@ -53,7 +83,7 @@ the esp32 starts its own wifi hotspot, you open a page in the browser and pick a
 
 ### Display
 
-compared a 160x80 display with the 1.3 inch 240x240 ST7789. the bigger one has more pixels so fewer seconds of video fit in 4MB of flash and the frame rate will be lower. i picked it anyway because [your reason].
+I compared a 160x80 display with the 1.3 inch 240x240 ST7789. the bigger one has more pixels so fewer seconds of video fit in 4MB of flash and the frame rate will be lower. i picked it anyway because i wanted a personal colored display which could display almost every color this has 65k of it hehehe yayya  
 
 ### Battery
 
