@@ -37,6 +37,13 @@ On 6th Jan ive my friend's birthday and i wanted to do somehting special and som
 
 first plan was a small OLED or LEDs, then i switched to a color display so my friend can upload any gif or video.
 
+
+### Cover Image
+
+![Rough design sketch](images/CoverImage.png)
+
+will change this to the 3d model real soon
+
 ### How the upload will work
 
 the esp32 starts its own wifi hotspot, you open a page in the browser and pick a video, the page converts it to small JPEG frames, and the esp32 saves them to flash and loops them. i haven't written the firmware yet, this is the plan.
