@@ -3,10 +3,11 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "1.5h"
+total_time: "1h 30m"
 ---
 
-## December 19, 2026: Repo, BOM and first push
+# December 19, 2026: Repo, BOM and first push
+<!-- fabricate:entry 6939 -->
 
 it was 3 am when i started the last journal and i fell asleep forgot to journal so im adding both bits together today yeah so today was creating the BOM and finalizing the orders so they arrive at time! i will do the wiring and schematics today too maybe idk will jorunal it.
 
@@ -21,15 +22,16 @@ the extra switches (9, only 2 used) and resistors (40, only 1 used) are minimum 
 
 Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i checked each part against the others before ordering.
 
-![FlyRobo cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart1FlyRobo.png)
+![FlyRobo cart](https://fabricate.hackclub-assets.com/d05879df40b3ded75745808c789d856e5ae7dceabc70f0f2b972570f70f1e741/image-png/Cart1FlyRobo.png)
 
-![Robu cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart2Robu.png)
+![Robu cart](https://fabricate.hackclub-assets.com/45143b43eee46a07f4a46c50b14d809404107036bf90091ee09d84cfbba9d10c/image-png/Cart2Robu.png)
 
-![Amazon cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/Cart3Amazon.png)
+![Amazon cart](https://fabricate.hackclub-assets.com/ccfcdfa8ed4670202993115e99b518d53c84a697efcbad98fccf0417e4dd5093/image-png/Cart3Amazon.png)
 
-**Total time spent: 0.5h**
+**Total time spent: 30m**
 
-## December 18, 2026: Idea, picking parts and starting the project
+# December 18, 2026: Idea, picking parts and starting the project
+<!-- fabricate:entry 6940 -->
 
 On 6th Jan ive my friend's birthday and i wanted to do somehting special and somehting cool for him for the birthday gift so i decided to make this project specifically for this reason. Amuleto is a small charm keychain where the user can upload there own video clip or gif! also it has a battery and usb c charging with a 3d printed custom case :3
 
@@ -40,7 +42,7 @@ first plan was a small OLED or LEDs, then i switched to a color display so my fr
 
 ### Cover Image
 
-![Rough design sketch](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/CoverImage.png)
+![](https://fabricate.hackclub-assets.com/a111785a559329e2bfc90a4e6c6cc3eae9988dc7f783519962d80d5000470ee6/image-png/image.png)
 
 
 will change this to the 3d model real soon
@@ -69,4 +71,4 @@ i chose FlyRobo for the ESP32 because i'd heard the amazon ones are often dead. 
 
 created the project on fabricate (tier 5, journal tracking) and made the github repo with an MIT license.
 
-**Total time spent: 1.0h**
+**Total time spent: 1h**
