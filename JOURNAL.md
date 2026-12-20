@@ -3,8 +3,53 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "2h"
+total_time: "3.1h"
 ---
+
+# December 21, 2026: KiCad wiring schematic
+
+It's 1 am and i again couldn't sleep so i wanted to get the schematics done real quick for this project
+
+there's no pcb in this project, so the schematic is basically my wiring diagram. everything is a module (ESP32-C3 Super Mini, ST7789 display, TP4056 charger, battery, two slide switches) so i drew them as connectors with net labels instead of long wires.
+
+### Libraries
+
+The libraries issue was same as KUMO (my other fabricate project) so we had to manually add the Switch library 
+
+i also had the ESP32 symbol listed twice in the library table and pointing at my Downloads folder, which would break on anyone else's computer. i moved it into hardware/lib and made it a project library.
+
+![Parts placed](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/kicad2.png)
+
+### Power section
+
+the battery goes to the TP4056 (B+ / B-), then TP4056 OUT+ goes through the power switch into the ESP32's 5V pin. i kept BAT- and GND as two separate nets on purpose because on a protected TP4056 the protection MOSFET sits between B- and OUT-, and merging them would make it look like the protection is bypassed.
+i also added a note on the sheet to switch it off while charging or flashing over USB, and that the charge resistor gets swapped to 4.7k (about 250mA).
+
+### Display and upload switch
+
+pins i used: GPIO4 = SCK, GPIO6 = MOSI, GPIO3 = DC, GPIO10 = RST, and GPIO1 for the upload switch (switch to GND). i avoided GPIO2, 8 and 9 because they're boot strapping pins (as per claude) and can cause flashing problems. the display backlight and VCC both go to 3V3.
+
+the display pin order is a guess for now, so i put a note on the sheet to check it against the real module when it arrives.
+
+![ESP32 wiring](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/kicad7.png)
+
+### ERC
+
+first run gave 28 violations, mostly unconnected pins because i hadn't wired the display yet. after wiring, i fixed:
+- a GND text label mixed with a GND power symbol, now it's just the power symbol
+- missing PWR_FLAGs on GND and +3V3
+- i wasn't sure if the 3V3 wire touched the GPIO4 wire, so i redrew it to be safe
+
+ended at 0 errors and 9 warnings. the warnings are all from the downloaded ESP32 symbol having "unspecified" pin types, plus a footprint library it can't find (i have no PCB so it doesn't matter).
+
+![ERC result](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/kicad8.png)
+
+![Full schematic](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/kicad6.png)
+
+exported the schematic as a PDF in the hardware folder.
+
+
+**Total time spent: 1.1h**
 
 # December 20, 2026: Orders placed, but out of money for the ESP32
 
@@ -50,7 +95,7 @@ the extra switches (9, only 2 used) and resistors (40, only 1 used) are minimum 
 
 ### Orders
 
-Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i checked each part against the others before ordering (which i'll be doing later).
+Robu ₹480.49 (₹49 shipping), FlyRobo ₹333 (₹59 shipping), Amazon ₹320. i'll be checking each part against the others before ordering
 
 ![FlyRobo cart](https://fabricate.hackclub-assets.com/d05879df40b3ded75745808c789d856e5ae7dceabc70f0f2b972570f70f1e741/image-png/Cart1FlyRobo.png)
 
