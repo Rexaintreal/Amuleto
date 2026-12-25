@@ -3,8 +3,40 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "3.1h"
+total_time: "3.5h"
 ---
+
+# December 25, 2026: Parts arrived (mostly)
+
+My exams are over finally and im finally home!!! also aslo MERRY CHRISTMAS Hacky Holidays haha yep so the parts arrived today and there are a few issues i was excited that omg it arrived so early!! 
+
+### What arrived
+
+the Robu parcel (display, TP4056, red and black wire) and the Amazon battery both came today. the ESP32 isn't ordered yet because i'm out of my old grant money.
+
+![Battery and TP4056](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/battery.png)
+
+### Display
+
+the module came with no header pins, just bare holes. the silkscreen reads GND VCC SCL SDA RES DC BLK, which matches the pin order i guessed in the schematic, and there's no CS pin i'm going to solder wires straight to the holes, which also keeps the keychain thinner. yaya :3
+
+![Display](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/display.png)
+
+### Wire
+
+the red and black 26AWG wire arrived in two bags. its cool flexible nice.
+
+![Wire](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/wires.png)
+
+### Missing resistors
+
+the 40 4.7k resistors were on my order but weren't in the box or on the packing slip, so i filed a missing item claim with photos of the packaging. all 9 switches arrived i can't charge the battery until i swap the TP4056's charge resistor, so ig i will get it from a local shop instead or maybe order it with the esp32 right away.
+
+![Missing item claim](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/complain.png)
+
+I really need to finish cad and finish this design phase i really want the grant money to 3d print the case and order the main esp32c3mini. will do it today itself ig its 12 pm rn.
+
+**Total time spent: 0.4h**
 
 # December 21, 2026: KiCad wiring schematic
 
