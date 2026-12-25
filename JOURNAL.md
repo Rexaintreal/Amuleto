@@ -3,8 +3,54 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "6.0h"
+total_time: "7.0h"
 ---
+
+# December 25, 2026: Finished the case (cutouts, keychain tab and lid)
+
+back again, part 3 of the day lol. finished the whole case in onshape today!!
+
+### Cutouts
+
+added holes for both USB-C ports on the sides and two switch slots with little thumb recesses on the bottom. my first charging port hole was on the wrong side of the origin so it didn't line up with the TP4056, moved it and it fit.
+
+![Misaligned USB](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_usb_misaligned.png)
+
+![Fixed USB](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_usb_fixed.png)
+
+![Switch slots](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S4_switch_slots.png)
+
+### Keychain tab
+
+added the tab and hole on top.
+
+![Cutouts and tab](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S4_cutouts.png)
+
+### The scary part
+
+my case disappeared from the parts list aaa. i had left "merge with all" ticked so it merged into the display block. unticked it and everything came back.
+
+![Case missing](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_case_missing.png)
+
+![Window open again](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_window_fixed.png)
+
+### Lid
+
+made the friction fit lid with an inner lip and a small chamfer so i can pry it open.
+
+![Lid](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S5_lid.png)
+
+### Done!!
+
+it looks so good omg :3
+
+![Front](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/final_front.png)
+
+![Back](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/final_back.png)
+
+[Onshape document](https://cad.onshape.com/documents/86b93e9b03ec8eceb82d666c/w/b58b57e7ee45d4a53c39bc0a/e/8fb3be478bc948eef12dd570)
+
+**Total time spent: 1h** 
 
 # December 25, 2026: Started the CAD (measuring, blocks and the tub)
 
