@@ -3,8 +3,66 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "3.5h"
+total_time: "6.0h"
 ---
+
+# December 25, 2026: Started the CAD (measuring, blocks and the tub)
+
+ok so same day, part 2. i started the case around 1 pm and i've never used onshape before so this was fun (and confusing lol). i want a no bs case that only needs to be printed once, so i used AI to plan the dimensions just to be safe.
+
+### The plan
+
+one piece tub with a window in the front and a friction fit lid at the back. i dropped the snap fit idea because it's the most likely thing to break on a one shot print. the plan is to print 3 lids with slightly different clearances so at least one fits.
+
+### Measuring
+
+i only have a normal 15cm scale so i added extra clearance everywhere (0.5mm around the display).
+
+![Measurements](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/dimensions.png)
+
+![Display on ruler](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/display_ruler.png)
+
+![TP4056 front](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/tp4056_front.png)
+
+![TP4056 back](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/tp4056_back.png)
+
+things that changed after measuring:
+- the display PCB is 40 x 28mm, bigger than expected
+- the USB-C ports go on the side walls and the switches on the bottom, not how my rough sketch had it
+- i'm designing for my old ESP32 (23 x 20mm), so the new one should fit too
+- the case comes out to about 32.2 x 44.2 x 25.8mm
+
+### Variables
+
+put every dimension in as a variable so i can change one number later instead of redrawing everything.
+
+![Variables](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S1_variables_a.png)
+
+![Variables continued](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S1_variables_b.png)
+
+### Component blocks
+
+made a simple block for each part (display, battery, ESP32, TP4056 and the two switches) to check they all fit. my display came out sideways the first time, then the dimensioning from the origin confused me a lot, and then my two switches were on top of each other aaa. fixed all of it.
+
+![Sideways display](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_display_sketch_wrong.png)
+
+![Overlapping switches](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cad_switch_overlap.png)
+
+![All blocks](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S2_blocks.png)
+
+![All blocks from the back](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S2_blocks_back.png)
+
+### Tub and window
+
+made the outer shell, rounded the corners, hollowed it from the back and cut the screen window. everything sits inside!! it's actually starting to look like a thing :3
+
+![Inside the tub](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S3_tub_inside.png)
+
+![Front window](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/S3_tub_window.png)
+
+stopping here for today. next: USB and switch cutouts, keychain tab, lid, then export.
+
+**Total time spent: 2.5h**
 
 # December 25, 2026: Parts arrived (mostly)
 
