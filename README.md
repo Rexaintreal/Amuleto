@@ -103,7 +103,8 @@ Final BOM Table-
 | 26AWG silicone wire, black | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-black/) |
 | 26AWG silicone wire, red | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-red/) |
 | 3D printed case (3 cases + 3 lids) | 1 | ₹489 | $5.32 | [link](https://nothintrid.xyz/order) |
-| Shipping (all orders) | 1 | ₹263 | $2.86 | |
+| Shipping (grant items) | 1 | ₹169 | $1.84 | |
+| Shipping (self-paid items) | 1 | ₹94 | $1.02 | |
 | **Total** | | **₹1732.49** | **$18.81** | |
 
 ## Journal
