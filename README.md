@@ -4,13 +4,13 @@
   <img src="https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/CoverImage.png" alt="Amuleto - keychain with a color display" width="100%">
 </p>
 
-Amuleto (charm or amulet) is a small keychain with a color display that plays any gif or video you upload over wifi. It has a battery, USB C charging and a custom 3D printed case. I'm making it as a birthday gift for my friend!!
+Amuleto (charm or amulet) is a small keychain with a color display that plays any photo or video you upload over wifi. It has a battery, USB C charging and a custom 3D printed case. I'm making it as a birthday gift for my friend!!
 
-> Situation rn: schematic and case CAD are done, ESP32 still needs to be ordered and the firmware isn't written yet
+> Situation rn: The firmware is now drafted and compiles in Wokwi, but isn't tested on hardware
 
 ## How it will work
 
-The ESP32 starts its own wifi hotspot, you open a page in the browser and pick a video, the page converts it to small JPEG frames, and the ESP32 saves them to flash and loops them.
+The ESP32 starts its own wifi hotspot, you open a page in the browser and pick photo or a video, the page converts it to small JPEG frames, and the ESP32 saves them to flash and loops them.
 
 ## Hardware
 
@@ -36,6 +36,36 @@ No PCB, it's all hand wired, so the schematic is basically the wiring diagram. M
 
 The TP4056 charges at 1A by default, which is too fast for this battery, so its charge resistor has to be swapped to 4.7k (about 250mA) before charging. Keep the power switch off while charging or flashing over USB.
 
+## Firmware
+
+The code is in [firmware/amuleto](firmware/amuleto/). It's a first draft that compiles in Wokwi, though it hasn't been tested on actual hardware yet. (Used Claude help for this)
+
+It turns up a WiFi hotspot with a simple web page where you can upload photos or videos, saves them as JPEGs to flash, and loops them on the display.
+
+![Website](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/website.png)
+
+
+### How to use
+
+1. Flip the upload switch on and restart the board.
+2. Join the `Amuleto` WiFi network (password: `amuleto123`).
+3. Open `192.168.4.1` in your browser and upload your photo or video.
+4. Flip the upload switch off and restart to start looping.
+
+### Flashing & dependencies
+
+Libraries needed:
+- Adafruit ST7735 and ST7789
+- JPEGDEC
+
+Arduino IDE board settings:
+
+| Setting | Value |
+|---|---|
+| Board | ESP32C3 Dev Module |
+| USB CDC On Boot | Enabled |
+| Partition Scheme | No OTA (2MB APP/2MB SPIFFS) |
+
 ## Case
 
 Designed in Onshape ([view it here](https://cad.onshape.com/documents/86b93e9b03ec8eceb82d666c/w/b58b57e7ee45d4a53c39bc0a/e/8fb3be478bc948eef12dd570)). It's a one piece tub with a window in the front, a keychain tab on top and a friction fit lid at the back, about 32.2 x 44.2 x 25.8mm without the tab.
@@ -58,7 +88,23 @@ Print all three lids and use whichever fits best.
 
 ## BOM
 
-It's in [BOM.csv](BOM.csv), about ₹1,133 ($12.3) without the 3D prints.
+It's in [BOM.csv](BOM.csv), about ₹1732.49 ($18.81)
+
+Final BOM Table- 
+
+| Item | Qty | INR | USD | Link |
+|---|---|---|---|---|
+| ESP32-C3 Super Mini 4MB Flash | 1 | ₹274 | $2.97 | [link](https://www.flyrobo.in/esp32-c3-super-mini-development-board-with-4mb-flash) |
+| 1.3 inch 240x240 ST7789 SPI TFT display | 1 | ₹349 | $3.78 | [link](https://robu.in/product/st7789-driver-spi-interface-display-module/) |
+| TP4056 Type-C charger module | 1 | ₹18 | $0.19 | [link](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) |
+| KP 702030 500mAh LiPo battery | 1 | ₹275 | $2.98 | [link](https://www.amazon.in/gp/product/B0H6V2RCPQ) |
+| Slide switch SS-12D00 1P2T | 9 | ₹14.49 | $0.16 | [link](https://robu.in/product/1-month-warranty-255/) |
+| 4.7k ohm 1/8W resistor | 40 | ₹10 | $0.11 | [link](https://robu.in/product/4-7k-ohm-1-8w-through-hole-resistor-pack-of-5000/) |
+| 26AWG silicone wire, black | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-black/) |
+| 26AWG silicone wire, red | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-red/) |
+| 3D printed case (3 cases + 3 lids) | 1 | ₹489 | $5.32 | [link](https://nothintrid.xyz/order) |
+| Shipping (all orders) | 1 | ₹263 | $2.86 | |
+| **Total** | | **₹1732.49** | **$18.81** | |
 
 ## Journal
 

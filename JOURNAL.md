@@ -3,8 +3,82 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "7.0h"
+total_time: "7.5h"
 ---
+
+# December 26, 2026: Finalizing BOM with cad parts, Writing Firmware
+
+So today i want to finish the design phase of this project and finally wait for it to be reviewed now that the cad is done i can move to finalizing the BOM there is a print on demand service in my city https://nothintrid.xyz/ i used it to get quotes
+
+### Quotes
+
+Ig this should be fine i thought it would be much cheaper tho..
+
+![Print cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/quote_cart.png)
+
+![Print quote](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/quote_summary.png)
+
+
+### Updating BOM
+
+I updated the [BOM.csv](BOM.csv) file the total comes to around ~20$ which is alot from what i initially expected (~10$) 
+
+![BOM Final](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/bomfinal.png)
+
+
+### Writing the firmware
+
+I was blank all i ever did was copy code from other github repos for firmwares in my hardware projects i never wrote something of my own except small weather app scripts in esp32. For this i wanted to start from scratch and write it myself atleast the first version with some help with AI (Claude).
+
+First we needed Header files (alot of em)
+- Wifi.h (I've used this before for previous projects) - for making the hotspot
+- WebServer.h - for the website where the images will be uplaoded
+- LittleFs.h - saving the images to flash
+- SPI.h - for the display ig
+- Adafruit_ST7789.h - very specific version of display driver 
+- JPEGDEC.h - turning images to pixels to display
+- page.h - to upload the web page
+
+
+After this we specify the pins and server web port then we finally start the loading part
+
+- draw() - we decode the image uploaded in the draw function 
+- text() - showing a message on the blank screen 
+- recieve() - incoming file recieving 
+- setup() - specifying pins on boot also making a hotspot and webserver (192.168.4.1) named Amuleto and password "amuleto123" also deleting the old picture to save the new one when the upload() is called
+- loop() - running the image in loop and checking if the next picture has been uploaded.
+
+![Code](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/code.png)
+
+
+### Page header file for webpage
+
+We create the page header file to import the html page it is responsive!! 
+
+- we resize the image to 240x240 so it could easily fit in the screen
+- we turn the canvas into a jpeg and send it as number 
+- when the uplaod is pressed we fix the frames and speed and wait until its loaded
+
+![Website](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/website.png)
+
+### Wokwi Compile check for firmware
+
+After finishing the first draft of the firmware i tested it in Wokwi for compile errors as arduino was taking a bit too long
+
+
+first we added the external libraries 
+
+![Libraries](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/libraries.png)
+
+and it COMPILED!!! no errros!!
+![Compiled](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/compiled.png)
+
+
+Ig we are done with the firmware and design phase yayaya!!
+![Terminal](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/terminal.png)
+
+**Total time spent: 0.5h**
+
 
 # December 25, 2026: Finished the case (cutouts, keychain tab and lid)
 
