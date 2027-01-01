@@ -8,11 +8,13 @@ total_time: "7.8h"
 
 # January 1, 2027: Case printed, and reusing my old ESP32
 
-happy new year!! :3
+happy new year!!
 
 ### The case is printed
 
 i got the case printed from [Kuraprints](https://kuraprints.xyz/) (order KP-2026-000227) in black PETG and paid for it myself. it came to ₹58.48 with free delivery. it looks great and the lid fits perfectly. the keychain hardware got lost so they didn't send it. the case is shipping to my college.
+
+![Kuraprints order](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/cartkura.png)
 
 ![Printed case](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/case1.jpeg)
 
