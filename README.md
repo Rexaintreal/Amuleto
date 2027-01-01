@@ -6,7 +6,7 @@
 
 Amuleto (charm or amulet) is a small keychain with a color display that plays any photo or video you upload over wifi. It has a battery, USB C charging and a custom 3D printed case. I'm making it as a birthday gift for my friend!!
 
-> Situation rn: The firmware is now drafted and compiles in Wokwi, but isn't tested on hardware
+> Situation rn: The case is printed and on its way. The firmware compiles in Wokwi, but isn't tested on hardware
 
 ## How it will work
 
@@ -14,7 +14,7 @@ The ESP32 starts its own wifi hotspot, you open a page in the browser and pick p
 
 ## Hardware
 
-- ESP32-C3 Super Mini
+- ESP32-C3 Super Mini (reused from an old board)
 - 1.3 inch 240x240 ST7789 color display
 - 500mAh LiPo battery (702030)
 - TP4056 USB C charger
@@ -83,29 +83,31 @@ Files are in [cad](cad):
 | Lid.stl | Lid with 0.25mm clearance per side |
 | Lid_loose.stl | Lid with 0.35mm clearance per side |
 | Assembly.step | Case, lid and component blocks |
+| CaseThick.stl | Thicker case, the one I printed |
+| LidThick.stl | Lid for the thicker case, the one I printed |
+| ThickAssembly.step | Assembly of the thicker version |
 
-Print all three lids and use whichever fits best.
+I printed CaseThick and LidThick in black PETG. For the original case, print all three lids and use whichever fits best.
 
 ## BOM
 
-It's in [BOM.csv](BOM.csv), about ₹1732.49 ($18.81)
+It's in [BOM.csv](BOM.csv), about ₹848.97 ($9.21)
 
 Final BOM Table- 
 
 | Item | Qty | INR | USD | Link |
 |---|---|---|---|---|
-| ESP32-C3 Super Mini 4MB Flash | 1 | ₹274 | $2.97 | [link](https://www.flyrobo.in/esp32-c3-super-mini-development-board-with-4mb-flash) |
+| ESP32-C3 Super Mini 4MB Flash (reused) | 1 | ₹0 | $0 | |
 | 1.3 inch 240x240 ST7789 SPI TFT display | 1 | ₹349 | $3.78 | [link](https://robu.in/product/st7789-driver-spi-interface-display-module/) |
 | TP4056 Type-C charger module | 1 | ₹18 | $0.19 | [link](https://robu.in/product/tp4056-1a-li-ion-lithium-battery-charging-module-with-current-protection-type-c/) |
 | KP 702030 500mAh LiPo battery | 1 | ₹275 | $2.98 | [link](https://www.amazon.in/gp/product/B0H6V2RCPQ) |
 | Slide switch SS-12D00 1P2T | 9 | ₹14.49 | $0.16 | [link](https://robu.in/product/1-month-warranty-255/) |
-| 4.7k ohm 1/8W resistor | 40 | ₹10 | $0.11 | [link](https://robu.in/product/4-7k-ohm-1-8w-through-hole-resistor-pack-of-5000/) |
+| 4.7k ohm resistor (from my own kit, order refunded) | 1 | ₹0 | $0 | |
 | 26AWG silicone wire, black | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-black/) |
 | 26AWG silicone wire, red | 1 | ₹20 | $0.22 | [link](https://robu.in/product/high-quality-ultra-flexible-26awg-silicone-wire-1000m-red/) |
-| 3D printed case (3 cases + 3 lids) | 1 | ₹489 | $5.32 | [link](https://nothintrid.xyz/order) |
-| Shipping (grant items) | 1 | ₹169 | $1.84 | |
-| Shipping (self-paid items) | 1 | ₹94 | $1.02 | |
-| **Total** | | **₹1732.49** | **$18.81** | |
+| 3D printed case (1 case + 1 lid) | 1 | ₹58.48 | $0.64 | [link](https://kuraprints.xyz/) |
+| Shipping | 1 | ₹94 | $1.02 | |
+| **Total** | | **₹848.97** | **$9.21** | |
 
 ## Journal
 

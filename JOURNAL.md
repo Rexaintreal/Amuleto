@@ -3,8 +3,33 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "7.5h"
+total_time: "7.8h"
 ---
+
+# January 1, 2027: Case printed, and reusing my old ESP32
+
+happy new year!! :3
+
+### The case is printed
+
+i got the case printed from [Kuraprints](https://kuraprints.xyz/) (order KP-2026-000227) in black PETG and paid for it myself. it came to ₹58.48 with free delivery. it looks great and the lid fits perfectly. the keychain hardware got lost so they didn't send it. the case is shipping to my college.
+
+![Printed case](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/case1.jpeg)
+
+### Resistors
+
+the missing 4.7k resistors got refunded as ₹10 in Robu coins. i have a kit with lots of resistors in my hostel room so i'll use one from there.
+
+### ESP32
+
+i'm reusing the ESP32-C3 Super Mini from my old board instead of buying a new one. i'm desoldering it at home today because i don't have a soldering iron at the hostel, i'll try to borrow one there.
+
+![Old ESP32 board](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/existingesp.jpeg)
+
+updated the BOM too, the total is now ₹848.97 (about $9.21), under my first $10 goal!!
+
+**Total time spent: 0.3h**
+
 
 # December 26, 2026: Finalizing BOM with cad parts, Writing Firmware
 
