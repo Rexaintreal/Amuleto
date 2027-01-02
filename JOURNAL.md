@@ -3,8 +3,36 @@ title: "Amuleto"
 github: "https://github.com/Rexaintreal/Amuleto"
 description: "A keychain with a color display that plays any gif or video you upload over wifi."
 created_at: "2026-12-18"
-total_time: "7.8h"
+total_time: "8.0h"
 ---
+
+# January 2, 2027: Desoldering didn't work, buying a new ESP32
+
+so the plan to reuse my old ESP32-C3 failed. i don't have the right equipment to desolder it, and i tried heating it with a borrowed iron and brushing the solder off, which could have damaged the board. i don't want to risk the gift on it with the 6th so close.
+
+new plan: wait for the Fabricate grant and order after it's approved. delivery takes 2-7 days and the review is expected between Jan 8 and 20, so Amuleto won't be ready for the 6th. i'll give my friend something else on the day and the keychain once it's built.
+
+asking the grant for:
+- ESP32-C3 SuperMini (₹259)
+- 4.7k resistor pack (₹15)
+- MakerBazar express shipping (₹100)
+
+that's ₹374, about $4.07.
+
+### The cart
+
+![MakerBazar cart](https://raw.githubusercontent.com/Rexaintreal/Amuleto/main/images/makerbazar_cart.png)
+
+the cart is ₹399 before shipping: ₹274 of project parts (ESP32 and resistors) and ₹125 of soldering stuff (iron, flux, solder wire), which is not part of the grant request. nothing is ordered yet.
+
+BOM updated: the new total is ₹1,222.97 (about $13.28) including shipping. soldering tools aren't counted in it.
+
+### Gift for the 6th
+
+since Amuleto won't make it in time, me and another friend are painting and doodling a tote bag for him. i ordered a plain off white bag and a set of 12 paints, and they arrive on Jan 4. she's bringing the markers and brush. Amuleto comes later as a second gift :3
+
+**Total time spent: 0.2**
+
 
 # January 1, 2027: Case printed, and reusing my old ESP32
 
